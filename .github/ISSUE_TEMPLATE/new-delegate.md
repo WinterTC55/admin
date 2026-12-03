@@ -3,7 +3,7 @@ name: New delegate
 about: Use this template to register a new WinterTC delegate from your Ecma member organisation. If you are attempting to self-register, you will need a colleague known to the committee or a representative of the secretariat to comment on the issue confirming your eligibility to participate on behalf of the member org you represent.
 title: 'New Delegate: [NAME]'
 labels: member-onboarding
-assignees: ctpip, jasnell, Ethan-Arrowood
+assignees: ctcpip, jasnell, Ethan-Arrowood
 
 ---
 
