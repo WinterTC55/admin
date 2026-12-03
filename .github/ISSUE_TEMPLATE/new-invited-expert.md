@@ -3,7 +3,7 @@ name: New invited expert
 about: Request to become an Invited Expert and participate in WinterTC meetings.
 title: 'New Invited Expert: [NAME]'
 labels: member-onboarding
-assignees: ctpip, jasnell, Ethan-Arrowood
+assignees: ctcpip, jasnell, Ethan-Arrowood
 
 ---
 
